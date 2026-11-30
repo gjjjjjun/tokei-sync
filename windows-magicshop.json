@@ -88,46 +88,14 @@
         "models": []
       },
       "yesterday": {
-        "hit": 93.32174457268356,
-        "in": 163046,
-        "cached": 2278400,
-        "out": 8322,
-        "reason": 3735,
-        "cost": 4.02766,
-        "sessions": 2,
-        "models": [
-          {
-            "in": 130186,
-            "out": 7480,
-            "cr": 2046080,
-            "cw": 0,
-            "reason": 3110,
-            "cost": 3.7219399999999996,
-            "cost_cny": 0.0,
-            "credits": 0.0,
-            "pin": 10.0,
-            "pout": 50.0,
-            "pcr": 1.0,
-            "name": "GPT-6 Astra",
-            "model_id": "openai/gpt-6-astra"
-          },
-          {
-            "in": 32860,
-            "out": 842,
-            "cr": 232320,
-            "cw": 0,
-            "reason": 625,
-            "cost": 0.30572000000000005,
-            "cost_cny": 0.0,
-            "credits": 0.0,
-            "pin": 5.0,
-            "pout": 30.0,
-            "pcr": 0.5,
-            "name": "Codex Auto Review",
-            "model_id": "codex-auto-review",
-            "pref": "GPT-5.5"
-          }
-        ]
+        "hit": 0.0,
+        "in": 0,
+        "cached": 0,
+        "out": 0,
+        "reason": 0,
+        "cost": 0.0,
+        "sessions": 0,
+        "models": []
       },
       "week": {
         "hit": 0.0,
@@ -182,46 +150,14 @@
         ]
       },
       "month": {
-        "hit": 96.1402206037663,
-        "in": 11726359,
-        "cached": 292082688,
-        "out": 1407352,
-        "reason": 377355,
-        "cost": 476.942869,
-        "sessions": 30,
-        "models": [
-          {
-            "in": 11311382,
-            "out": 1400757,
-            "cr": 290954240,
-            "cw": 0,
-            "reason": 374003,
-            "cost": 474.10590999999994,
-            "cost_cny": 0.0,
-            "credits": 0.0,
-            "pin": 10.0,
-            "pout": 50.0,
-            "pcr": 1.0,
-            "name": "GPT-6 Astra",
-            "model_id": "openai/gpt-6-astra"
-          },
-          {
-            "in": 414977,
-            "out": 6595,
-            "cr": 1128448,
-            "cw": 0,
-            "reason": 3352,
-            "cost": 2.836959,
-            "cost_cny": 0.0,
-            "credits": 0.0,
-            "pin": 5.0,
-            "pout": 30.0,
-            "pcr": 0.5,
-            "name": "Codex Auto Review",
-            "model_id": "codex-auto-review",
-            "pref": "GPT-5.5"
-          }
-        ]
+        "hit": 0.0,
+        "in": 0,
+        "cached": 0,
+        "out": 0,
+        "reason": 0,
+        "cost": 0.0,
+        "sessions": 0,
+        "models": []
       },
       "year": {
         "hit": 96.04879265976189,
@@ -229,7 +165,7 @@
         "cached": 970680320,
         "out": 4887490,
         "reason": 1315219,
-        "cost": 1578.4575786000005,
+        "cost": 1578.4575786,
         "sessions": 31,
         "models": [
           {
@@ -238,7 +174,7 @@
             "cr": 947110016,
             "cw": 0,
             "reason": 1262881,
-            "cost": 1570.1408860000004,
+            "cost": 1570.1408859999997,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -268,7 +204,7 @@
             "cr": 1128448,
             "cw": 0,
             "reason": 3352,
-            "cost": 2.836959,
+            "cost": 2.8369590000000002,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -286,7 +222,7 @@
         "cached": 970680320,
         "out": 4887490,
         "reason": 1315219,
-        "cost": 1578.4575786000005,
+        "cost": 1578.4575786,
         "sessions": 31,
         "models": [
           {
@@ -295,7 +231,7 @@
             "cr": 947110016,
             "cw": 0,
             "reason": 1262881,
-            "cost": 1570.1408860000004,
+            "cost": 1570.1408859999997,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -325,7 +261,7 @@
             "cr": 1128448,
             "cw": 0,
             "reason": 3352,
-            "cost": 2.836959,
+            "cost": 2.8369590000000002,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -414,6 +350,16 @@
   "gemini": {
     "ranges": {
       "today": {
+        "hit": 0.0,
+        "in": 0,
+        "out": 0,
+        "cached": 0,
+        "thoughts": 0,
+        "cost": 0.0,
+        "sessions": 0,
+        "models": []
+      },
+      "yesterday": {
         "hit": 92.75082690484022,
         "in": 1347388,
         "out": 84622,
@@ -432,41 +378,6 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Carbon",
-            "pref": "Gemini 3.5 Flash"
-          }
-        ]
-      },
-      "yesterday": {
-        "hit": 93.36038848041031,
-        "in": 3121079,
-        "out": 132374,
-        "cached": 43885873,
-        "thoughts": 83806,
-        "cost": 13.210119,
-        "sessions": 4,
-        "models": [
-          {
-            "in": 3073436,
-            "out": 130073,
-            "cached": 43885873,
-            "thoughts": 81639,
-            "cost": 13.098443,
-            "pin": 1.5,
-            "pout": 9.0,
-            "pcr": 0.15,
-            "name": "Gemini 4 Carbon",
-            "pref": "Gemini 3.5 Flash"
-          },
-          {
-            "in": 47643,
-            "out": 2301,
-            "cached": 0,
-            "thoughts": 2167,
-            "cost": 0.111676,
-            "pin": 1.5,
-            "pout": 9.0,
-            "pcr": 0.15,
-            "name": "Gemini 4 Hydrogen",
             "pref": "Gemini 3.5 Flash"
           }
         ]
@@ -530,39 +441,14 @@
         ]
       },
       "month": {
-        "hit": 93.61949424674744,
-        "in": 11967703,
-        "out": 832715,
-        "cached": 175598980,
-        "thoughts": 611591,
-        "cost": 57.290155,
-        "sessions": 9,
-        "models": [
-          {
-            "in": 11920060,
-            "out": 830414,
-            "cached": 175598980,
-            "thoughts": 609424,
-            "cost": 57.178479,
-            "pin": 1.5,
-            "pout": 9.0,
-            "pcr": 0.15,
-            "name": "Gemini 4 Carbon",
-            "pref": "Gemini 3.5 Flash"
-          },
-          {
-            "in": 47643,
-            "out": 2301,
-            "cached": 0,
-            "thoughts": 2167,
-            "cost": 0.111676,
-            "pin": 1.5,
-            "pout": 9.0,
-            "pcr": 0.15,
-            "name": "Gemini 4 Hydrogen",
-            "pref": "Gemini 3.5 Flash"
-          }
-        ]
+        "hit": 0.0,
+        "in": 0,
+        "out": 0,
+        "cached": 0,
+        "thoughts": 0,
+        "cost": 0.0,
+        "sessions": 0,
+        "models": []
       },
       "year": {
         "hit": 93.61949424674744,
@@ -931,12 +817,12 @@
       "month": {
         "in": 0,
         "out": 0,
-        "sessions": 1,
-        "calls": 4,
-        "sub_agents": 1,
-        "turns": 50,
-        "duration": 1916941,
-        "ctx": 68.7175,
+        "sessions": 0,
+        "calls": 0,
+        "sub_agents": 0,
+        "turns": 0,
+        "duration": 0,
+        "ctx": 0.0,
         "models": []
       },
       "year": {
@@ -2934,15 +2820,15 @@
     }
   },
   "_device": "windows-magicshop",
-  "_ts": 1796054255,
+  "_ts": 1796056070,
   "_range_bounds": {
     "today": {
-      "start": "2026-11-30",
-      "end": "2026-12-01"
+      "start": "2026-12-01",
+      "end": "2026-12-02"
     },
     "yesterday": {
-      "start": "2026-11-29",
-      "end": "2026-11-30"
+      "start": "2026-11-30",
+      "end": "2026-12-01"
     },
     "week": {
       "start": "2026-11-30",
@@ -2953,8 +2839,8 @@
       "end": "2026-11-30"
     },
     "month": {
-      "start": "2026-11-01",
-      "end": "2026-12-01"
+      "start": "2026-12-01",
+      "end": "2027-01-01"
     },
     "year": {
       "start": "2026-01-01",
