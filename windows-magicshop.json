@@ -166,7 +166,7 @@
         "cached": 362718848,
         "out": 1542324,
         "reason": 545488,
-        "cost": 519.4025790000001,
+        "cost": 519.402579,
         "sessions": 119,
         "models": [
           {
@@ -205,7 +205,7 @@
             "cr": 22190848,
             "cw": 0,
             "reason": 20331,
-            "cost": 23.515149000000005,
+            "cost": 23.515149,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -232,7 +232,7 @@
             "cr": 43096064,
             "cw": 0,
             "reason": 49572,
-            "cost": 73.24599400000001,
+            "cost": 73.245994,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -265,7 +265,7 @@
         "cached": 362718848,
         "out": 1542324,
         "reason": 545488,
-        "cost": 519.4025790000001,
+        "cost": 519.402579,
         "sessions": 119,
         "models": [
           {
@@ -304,7 +304,7 @@
             "cr": 22190848,
             "cw": 0,
             "reason": 20331,
-            "cost": 23.515149000000005,
+            "cost": 23.515149,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -322,7 +322,7 @@
         "cached": 1333399168,
         "out": 6429814,
         "reason": 1860707,
-        "cost": 2097.8601576,
+        "cost": 2097.8601575999996,
         "sessions": 123,
         "models": [
           {
@@ -331,7 +331,7 @@
             "cr": 1247388928,
             "cw": 0,
             "reason": 1782213,
-            "cost": 2010.1332479999994,
+            "cost": 2010.1332479999999,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -361,7 +361,7 @@
             "cr": 23319296,
             "cw": 0,
             "reason": 23683,
-            "cost": 26.352108000000005,
+            "cost": 26.352108,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -394,7 +394,7 @@
         "cached": 1333399168,
         "out": 6429814,
         "reason": 1860707,
-        "cost": 2097.8601576,
+        "cost": 2097.8601575999996,
         "sessions": 123,
         "models": [
           {
@@ -403,7 +403,7 @@
             "cr": 1247388928,
             "cw": 0,
             "reason": 1782213,
-            "cost": 2010.1332479999994,
+            "cost": 2010.1332479999999,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -433,7 +433,7 @@
             "cr": 23319296,
             "cw": 0,
             "reason": 23683,
-            "cost": 26.352108000000005,
+            "cost": 26.352108,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -537,14 +537,27 @@
   "gemini": {
     "ranges": {
       "today": {
-        "hit": 0.0,
-        "in": 0,
-        "out": 0,
-        "cached": 0,
-        "thoughts": 0,
-        "cost": 0.0,
-        "sessions": 0,
-        "models": []
+        "hit": 92.47155324326593,
+        "in": 179433,
+        "out": 30514,
+        "cached": 2203967,
+        "thoughts": 17452,
+        "cost": 1.031439,
+        "sessions": 1,
+        "models": [
+          {
+            "in": 179433,
+            "out": 30514,
+            "cached": 2203967,
+            "thoughts": 17452,
+            "cost": 1.031439,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini 4 Hydrogen",
+            "pref": "Gemini 3.5 Flash"
+          }
+        ]
       },
       "yesterday": {
         "hit": 0.0,
@@ -557,13 +570,13 @@
         "models": []
       },
       "week": {
-        "hit": 92.37277841954685,
-        "in": 1444253,
-        "out": 95161,
-        "cached": 17491253,
-        "thoughts": 78112,
-        "cost": 6.349524,
-        "sessions": 3,
+        "hit": 92.38382119607826,
+        "in": 1623686,
+        "out": 125675,
+        "cached": 19695220,
+        "thoughts": 95564,
+        "cost": 7.380963,
+        "sessions": 4,
         "models": [
           {
             "in": 1444253,
@@ -575,6 +588,18 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Carbon",
+            "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 179433,
+            "out": 30514,
+            "cached": 2203967,
+            "thoughts": 17452,
+            "cost": 1.031439,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini 4 Hydrogen",
             "pref": "Gemini 3.5 Flash"
           }
         ]
@@ -615,14 +640,26 @@
         ]
       },
       "month": {
-        "hit": 72.22301877702711,
-        "in": 96865,
-        "out": 10539,
-        "cached": 251859,
-        "thoughts": 15826,
-        "cost": 0.420361,
-        "sessions": 1,
+        "hit": 89.88706222704387,
+        "in": 276298,
+        "out": 41053,
+        "cached": 2455826,
+        "thoughts": 33278,
+        "cost": 1.4518,
+        "sessions": 2,
         "models": [
+          {
+            "in": 179433,
+            "out": 30514,
+            "cached": 2203967,
+            "thoughts": 17452,
+            "cost": 1.031439,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini 4 Hydrogen",
+            "pref": "Gemini 3.5 Flash"
+          },
           {
             "in": 96865,
             "out": 10539,
@@ -638,13 +675,13 @@
         ]
       },
       "year": {
-        "hit": 93.5797877392778,
-        "in": 12064568,
-        "out": 843254,
-        "cached": 175850839,
-        "thoughts": 627417,
-        "cost": 57.710517,
-        "sessions": 10,
+        "hit": 93.56590764123918,
+        "in": 12244001,
+        "out": 873768,
+        "cached": 178054806,
+        "thoughts": 644869,
+        "cost": 58.741955,
+        "sessions": 11,
         "models": [
           {
             "in": 12016925,
@@ -659,11 +696,11 @@
             "pref": "Gemini 3.5 Flash"
           },
           {
-            "in": 47643,
-            "out": 2301,
-            "cached": 0,
-            "thoughts": 2167,
-            "cost": 0.111676,
+            "in": 227076,
+            "out": 32815,
+            "cached": 2203967,
+            "thoughts": 19619,
+            "cost": 1.143115,
             "pin": 1.5,
             "pout": 9.0,
             "pcr": 0.15,
@@ -673,13 +710,13 @@
         ]
       },
       "all": {
-        "hit": 93.5797877392778,
-        "in": 12064568,
-        "out": 843254,
-        "cached": 175850839,
-        "thoughts": 627417,
-        "cost": 57.710517,
-        "sessions": 10,
+        "hit": 93.56590764123918,
+        "in": 12244001,
+        "out": 873768,
+        "cached": 178054806,
+        "thoughts": 644869,
+        "cost": 58.741955,
+        "sessions": 11,
         "models": [
           {
             "in": 12016925,
@@ -694,11 +731,11 @@
             "pref": "Gemini 3.5 Flash"
           },
           {
-            "in": 47643,
-            "out": 2301,
-            "cached": 0,
-            "thoughts": 2167,
-            "cost": 0.111676,
+            "in": 227076,
+            "out": 32815,
+            "cached": 2203967,
+            "thoughts": 19619,
+            "cost": 1.143115,
             "pin": 1.5,
             "pout": 9.0,
             "pcr": 0.15,
@@ -3007,7 +3044,7 @@
     }
   },
   "_device": "windows-magicshop",
-  "_ts": 1796543085,
+  "_ts": 1796544909,
   "_range_bounds": {
     "today": {
       "start": "2026-12-06",
@@ -12621,7 +12658,7 @@
         "claude": 0.0,
         "codex": 30.75,
         "codex_reserve": 0.0,
-        "gemini": 0.0,
+        "gemini": 1.03,
         "grok": 0.0,
         "hermes": 0.0,
         "openclaw": 0.0,
@@ -12639,7 +12676,7 @@
         "musecode": 0.0,
         "cmdcode": 0.0,
         "prime_agent": 0.0,
-        "total": 30.75,
+        "total": 31.78,
         "c_in": 0,
         "c_out": 0,
         "c_cr": 0,
@@ -12688,7 +12725,7 @@
         "g_out": 0,
         "g_cr": 0,
         "g_reason": 0,
-        "tokens": 18433517,
+        "tokens": 20864883,
         "cost_cny": 0.0,
         "cny_by_tool": {}
       }
