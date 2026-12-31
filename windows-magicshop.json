@@ -113,7 +113,7 @@
         "cached": 127197356,
         "out": 424001,
         "reason": 43763,
-        "cost": 182.7620435,
+        "cost": 182.76204350000003,
         "sessions": 27,
         "models": [
           {
@@ -2889,7 +2889,7 @@
     }
   },
   "_device": "windows-magicshop",
-  "_ts": 1798759992,
+  "_ts": 1798760296,
   "_range_bounds": {
     "today": {
       "start": "2027-01-01",
