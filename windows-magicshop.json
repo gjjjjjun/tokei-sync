@@ -245,7 +245,7 @@
             "cr": 22441856,
             "cw": 0,
             "reason": 48986,
-            "cost": 5.4797336,
+            "cost": 5.479733599999999,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 2.0,
@@ -2889,7 +2889,7 @@
     }
   },
   "_device": "windows-magicshop",
-  "_ts": 1798750257,
+  "_ts": 1798750561,
   "_range_bounds": {
     "today": {
       "start": "2027-01-01",
