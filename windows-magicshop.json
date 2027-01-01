@@ -122,7 +122,7 @@
             "cr": 123914351,
             "cw": 0,
             "reason": 39337,
-            "cost": 177.51137100000003,
+            "cost": 177.511371,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -175,7 +175,7 @@
         "cached": 1992670954,
         "out": 8985438,
         "reason": 2531484,
-        "cost": 3007.9392981000005,
+        "cost": 3007.9392981,
         "sessions": 28,
         "models": [
           {
@@ -214,7 +214,7 @@
             "cr": 40249088,
             "cw": 0,
             "reason": 5825,
-            "cost": 55.895068,
+            "cost": 55.89506800000001,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 10.0,
@@ -229,7 +229,7 @@
             "cr": 41884777,
             "cw": 0,
             "reason": 40824,
-            "cost": 47.9979235,
+            "cost": 47.997923500000006,
             "cost_cny": 0.0,
             "credits": 0.0,
             "pin": 5.0,
@@ -333,13 +333,13 @@
   "gemini": {
     "ranges": {
       "today": {
-        "hit": 92.18622057984862,
-        "in": 1634843,
-        "out": 94489,
-        "cached": 19287721,
-        "thoughts": 55523,
-        "cost": 6.695531,
-        "sessions": 4,
+        "hit": 92.07039080235195,
+        "in": 1672127,
+        "out": 95645,
+        "cached": 19415003,
+        "thoughts": 58268,
+        "cost": 6.805658,
+        "sessions": 5,
         "models": [
           {
             "in": 1634843,
@@ -351,6 +351,18 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Neon",
+            "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 37284,
+            "out": 1156,
+            "cached": 127282,
+            "thoughts": 2745,
+            "cost": 0.110127,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini Helium Tiered Xhigh",
             "pref": "Gemini 3.5 Flash"
           }
         ]
@@ -391,13 +403,13 @@
         ]
       },
       "week": {
-        "hit": 94.45446825282994,
-        "in": 89575979,
-        "out": 7938548,
-        "cached": 1525706073,
-        "thoughts": 4263478,
-        "cost": 550.599416,
-        "sessions": 55,
+        "hit": 94.45272520914708,
+        "in": 89613263,
+        "out": 7939704,
+        "cached": 1525833355,
+        "thoughts": 4266223,
+        "cost": 550.709543,
+        "sessions": 56,
         "models": [
           {
             "in": 82631370,
@@ -433,6 +445,18 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Hydrogen Tiered High",
+            "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 37284,
+            "out": 1156,
+            "cached": 127282,
+            "thoughts": 2745,
+            "cost": 0.110127,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini Helium Tiered Xhigh",
             "pref": "Gemini 3.5 Flash"
           }
         ]
@@ -473,13 +497,13 @@
         ]
       },
       "month": {
-        "hit": 92.18622057984862,
-        "in": 1634843,
-        "out": 94489,
-        "cached": 19287721,
-        "thoughts": 55523,
-        "cost": 6.695531,
-        "sessions": 4,
+        "hit": 92.07039080235195,
+        "in": 1672127,
+        "out": 95645,
+        "cached": 19415003,
+        "thoughts": 58268,
+        "cost": 6.805658,
+        "sessions": 5,
         "models": [
           {
             "in": 1634843,
@@ -491,18 +515,30 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Neon",
+            "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 37284,
+            "out": 1156,
+            "cached": 127282,
+            "thoughts": 2745,
+            "cost": 0.110127,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini Helium Tiered Xhigh",
             "pref": "Gemini 3.5 Flash"
           }
         ]
       },
       "year": {
-        "hit": 92.18622057984862,
-        "in": 1634843,
-        "out": 94489,
-        "cached": 19287721,
-        "thoughts": 55523,
-        "cost": 6.695531,
-        "sessions": 4,
+        "hit": 92.07039080235195,
+        "in": 1672127,
+        "out": 95645,
+        "cached": 19415003,
+        "thoughts": 58268,
+        "cost": 6.805658,
+        "sessions": 5,
         "models": [
           {
             "in": 1634843,
@@ -515,17 +551,29 @@
             "pcr": 0.15,
             "name": "Gemini 4 Neon",
             "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 37284,
+            "out": 1156,
+            "cached": 127282,
+            "thoughts": 2745,
+            "cost": 0.110127,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini Helium Tiered Xhigh",
+            "pref": "Gemini 3.5 Flash"
           }
         ]
       },
       "all": {
-        "hit": 94.34759866281914,
-        "in": 153738573,
-        "out": 13812277,
-        "cached": 2566142126,
-        "thoughts": 7228911,
-        "cost": 882.461173,
-        "sessions": 82,
+        "hit": 94.34656992739421,
+        "in": 153775857,
+        "out": 13813433,
+        "cached": 2566269408,
+        "thoughts": 7231656,
+        "cost": 882.5713,
+        "sessions": 83,
         "models": [
           {
             "in": 134519529,
@@ -585,6 +633,18 @@
             "pout": 9.0,
             "pcr": 0.15,
             "name": "Gemini 4 Hydrogen Tiered High",
+            "pref": "Gemini 3.5 Flash"
+          },
+          {
+            "in": 37284,
+            "out": 1156,
+            "cached": 127282,
+            "thoughts": 2745,
+            "cost": 0.110127,
+            "pin": 1.5,
+            "pout": 9.0,
+            "pcr": 0.15,
+            "name": "Gemini Helium Tiered Xhigh",
             "pref": "Gemini 3.5 Flash"
           }
         ]
@@ -2889,7 +2949,7 @@
     }
   },
   "_device": "windows-magicshop",
-  "_ts": 1798797227,
+  "_ts": 1798799040,
   "_range_bounds": {
     "today": {
       "start": "2027-01-01",
@@ -13871,7 +13931,7 @@
         "claude": 0.0,
         "codex": 0.0,
         "codex_reserve": 0.0,
-        "gemini": 6.7,
+        "gemini": 6.81,
         "grok": 0.0,
         "hermes": 0.0,
         "openclaw": 0.0,
@@ -13889,7 +13949,7 @@
         "musecode": 0.0,
         "cmdcode": 0.0,
         "prime_agent": 0.0,
-        "total": 6.7,
+        "total": 6.81,
         "c_in": 0,
         "c_out": 0,
         "c_cr": 0,
@@ -13938,7 +13998,7 @@
         "g_out": 0,
         "g_cr": 0,
         "g_reason": 0,
-        "tokens": 21072576,
+        "tokens": 21241043,
         "cost_cny": 0.0,
         "cny_by_tool": {}
       }
